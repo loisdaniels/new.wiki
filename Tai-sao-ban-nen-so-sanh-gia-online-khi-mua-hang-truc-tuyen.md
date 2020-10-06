@@ -1,3 +1,5 @@
+# Tại sao bạn nên so sánh giá online khi mua hàng trực tuyến
+
 **Hình thức so sánh giá trực tuyến có thể giúp người dùng tiết kiệm được nhiều thời gian, công sức và tiền bạc khi sử dụng hình thức mua hàng trực tuyến. Các website so sánh giá trực tuyến trên thị trường hiện nay mang đến cho người dùng những thông tin sản phẩm chất lượng nhất.**
 
 ## Xu hướng mua hàng online hiện nay đối với nhiều người
